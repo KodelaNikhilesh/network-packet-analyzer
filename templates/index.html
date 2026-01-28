@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Network Packet Analyzer</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<h1>🌐 Network Packet Analyzer</h1>
+
+<div class="container">
+    <div class="card">
+        <h2>Upload Wireshark CSV or PCAPNG</h2>
+        <form method="POST" enctype="multipart/form-data">
+            <input type="file" name="file" accept=".csv,.pcapng" required>
+            <button type="submit">Analyze Traffic</button>
+        </form>
+        <br>
+        <a href="/guide" class="safe">How it works</a>
+    </div>
+</div>
+
+</body>
+</html>
+

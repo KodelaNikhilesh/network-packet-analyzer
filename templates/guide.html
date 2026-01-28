@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>How It Works</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<h1>🧠 How Network Packet Analyzer Works</h1>
+
+<div class="container">
+    <div class="card">
+        <h3>Step 1: Capture Packets</h3>
+        <p>Capture traffic using Wireshark and export as CSV or PCAPNG.</p>
+
+        <h3>Step 2: Upload File</h3>
+        <p>Upload the file to the analyzer.</p>
+
+        <h3>Step 3: Analysis</h3>
+        <ul>
+            <li>Protocol distribution</li>
+            <li>ML-based anomaly detection</li>
+            <li>Timeline traffic analysis</li>
+        </ul>
+
+        <h3>Protocols Explained</h3>
+        <ul>
+            <li><b>TCP</b>: Reliable, connection-oriented</li>
+            <li><b>UDP</b>: Fast, connectionless</li>
+            <li><b>ICMP</b>: Diagnostics (ping)</li>
+            <li><b>HTTP / HTTPS</b>: Web traffic</li>
+            <li><b>DNS</b>: Name resolution</li>
+        </ul>
+    </div>
+</div>
+
+<div class="container">
+    <div class="card" style="text-align:center;">
+        <a href="/" class="safe">⬅ Back to Upload</a>
+    </div>
+</div>
+
+</body>
+</html>

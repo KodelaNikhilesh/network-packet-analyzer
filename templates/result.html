@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Analysis Result</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<h1>📊 Network Analysis Report</h1>
+
+<div class="summary">
+    <div class="box">
+        <h3>Total Packets</h3>
+        <p>{{ total_packets }}</p>
+    </div>
+
+    <div class="box">
+        <h3>Packet Anomalies</h3>
+        <p class="{{ 'alert' if anomaly_count > 0 else 'safe' }}">
+            {{ anomaly_count }}
+        </p>
+    </div>
+</div>
+
+<h2>Traffic Visualization</h2>
+
+<div class="chart-container">
+    <img src="/static/charts/protocols.png">
+    <img src="/static/charts/sources.png">
+    <img src="/static/charts/timeline.png">
+</div>
+
+<div class="download">
+    <a href="/download">⬇ Download PDF Report</a>
+    <br><br>
+    <a href="/" class="safe">⬅ Back to Upload</a>
+</div>
+
+</body>
+</html>
